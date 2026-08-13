@@ -1,0 +1,52 @@
+name: drink_order_app
+description: Ứng dụng đặt đồ uống - BTL Flutter + Spring Boot
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Tiếng Việt cho các widget dựng sẵn (lịch chọn ngày, nút Huỷ/OK...)
+  flutter_localizations:
+    sdk: flutter
+
+  # HTTP client - gửi request đến Spring Boot API
+  dio: ^5.7.0
+
+  # State management
+  provider: ^6.1.2
+
+  # Lưu JWT token vào thiết bị
+  shared_preferences: ^2.3.2
+
+  # Icons đẹp hơn
+  cupertino_icons: ^1.0.8
+
+  # Hiển thị ảnh từ URL (có cache)
+  cached_network_image: ^3.4.1
+
+  # Rating bar (hiển thị sao đánh giá)
+  flutter_rating_bar: ^4.0.1
+
+  # Định dạng số tiền
+  intl: ^0.20.2
+
+  # Lấy toạ độ thiết bị để điền nhanh địa chỉ giao hàng
+  geolocator: ^13.0.2
+
+  # Chọn ảnh từ thư viện/camera để upload (dùng ở trang quản trị)
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
